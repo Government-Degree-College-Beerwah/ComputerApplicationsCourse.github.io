@@ -1,0 +1,254 @@
+
+        <!-- Semester 1 Section -->
+        <section id="sem1" class="content-section hidden py-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+                                <li class="breadcrumb-item active">Semester 1</li>
+                            </ol>
+                        </nav>
+                        <h2 class="section-title">Semester 1 - Foundation</h2>
+                    </div>
+                </div>
+
+                <!-- Course Cards -->
+                <div class="row g-4 mb-5">
+                    <!-- Major Course -->
+                    <div class="col-lg-4">
+                        <div class="card course-card border-primary">
+                            <div class="card-header bg-primary text-white">
+                                <h6 class="mb-0">Major Course</h6>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Computer Fundamentals</h5>
+                                <p class="small text-muted mb-2">CAP122J</p>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge bg-info">Theory: 4</span>
+                                    <span class="badge bg-success">Practical: 2</span>
+                                </div>
+                                <button class="btn btn-outline-primary btn-sm" onclick="showCourseDetails('cap122j')">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Minor Course -->
+                    <div class="col-lg-4">
+                        <div class="card course-card border-secondary">
+                            <div class="card-header bg-secondary text-white">
+                                <h6 class="mb-0">Applied Computing (Minor)</h6>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Digital Electronics</h5>
+                                <p class="small text-muted mb-2">ACP124N</p>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="badge bg-info">Theory: 4</span>
+                                    <span class="badge bg-success">Practical: 2</span>
+                                </div>
+                                <button class="btn btn-outline-secondary btn-sm" onclick="showCourseDetails('acp124n')">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Courses -->
+                    <div class="col-lg-4">
+                        <div class="card course-card border-warning">
+                            <div class="card-header bg-warning text-dark">
+                                <h6 class="mb-0">Skill Enhancement (Choose One)</h6>
+                            </div>
+                            <div class="card-body">
+                                <h6 class="card-title">Programming with C (Basic)</h6>
+                                <p class="small text-muted mb-1">JSD122S - Credits: 2+2</p>
+
+                                <hr class="my-2">
+
+                                <h6 class="card-title">Internet Basics and HTML</h6>
+                                <p class="small text-muted mb-2">WDP122S - Credits: 2+2</p>
+
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-outline-warning btn-sm" onclick="showSection('jsd')">
+                                        JSD Course
+                                    </button>
+                                    <button class="btn btn-outline-warning btn-sm" onclick="showSection('wdp')">
+                                        WDP Course
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Fundamentals Detailed Syllabus -->
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0">CAP122J: Computer Fundamentals - Detailed Syllabus</h5>
+                            </div>
+                            <div class="card-body">
+                                <!-- Unit 1 -->
+                                <div class="row mb-4">
+                                    <div class="col-12">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="text-primary mb-0">UNIT I - Introduction to Computers</h6>
+                                            <button class="btn btn-outline-primary notes-btn" onclick="showNotesModal('Unit 1 Notes')">
+                                                <i class="bi bi-file-text"></i> Notes
+                                            </button>
+                                        </div>
+                                        <div class="p-3 bg-light rounded">
+                                            <p class="mb-2"><strong>Topics Covered:</strong></p>
+                                            <ul class="mb-3">
+                                                <li>Introduction to Computers, History, Generation of Computers</li>
+                                                <li>Data Processing, Memory Hierarchy</li>
+                                                <li>Input/Output devices, BIOS, VDU</li>
+                                                <li>Data Representation - Binary, Decimal, Octal, Hexadecimal conversions</li>
+                                                <li>1's and 2's complement</li>
+                                                <li>Block Diagram of a Basic Computer and its working</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Unit 2 -->
+                                <div class="row mb-4">
+                                    <div class="col-12">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="text-primary mb-0">UNIT II - Software Systems</h6>
+                                            <button class="btn btn-outline-primary notes-btn" onclick="showNotesModal('Unit 2 Notes')">
+                                                <i class="bi bi-file-text"></i> Notes
+                                            </button>
+                                        </div>
+                                        <div class="p-3 bg-light rounded">
+                                            <p class="mb-2"><strong>Topics Covered:</strong></p>
+                                            <ul class="mb-3">
+                                                <li>Application Software and System Software</li>
+                                                <li>Open-Source Software and Proprietary Software</li>
+                                                <li>Computer Languages and its types (Machine, Assembly, High Level)</li>
+                                                <li>Translators, Compiler, Interpreter</li>
+                                                <li>Operating System and its functions</li>
+                                                <li>Types (Single-User, Multi-User, Multi-Tasking, Time-Sharing, Distributed, Real-Time)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Unit 3 -->
+                                <div class="row mb-4">
+                                    <div class="col-12">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="text-primary mb-0">UNIT III - Data Communication & Networks</h6>
+                                            <button class="btn btn-outline-primary notes-btn" onclick="showNotesModal('Unit 3 Notes')">
+                                                <i class="bi bi-file-text"></i> Notes
+                                            </button>
+                                        </div>
+                                        <div class="p-3 bg-light rounded">
+                                            <p class="mb-2"><strong>Topics Covered:</strong></p>
+                                            <ul class="mb-3">
+                                                <li>Data Communication - Need for Network Communication</li>
+                                                <li>Modes of Communication - Simplex, Duplex, Half-Duplex</li>
+                                                <li>Introduction to Networks: LAN, MAN, WAN</li>
+                                                <li>Protocols - Ethernet, IP, TCP, UDP, HTTP</li>
+                                                <li>Networking Elements - Switch, Router, Server, Firewall</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Unit 4 -->
+                                <div class="row mb-4">
+                                    <div class="col-12">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="text-primary mb-0">UNIT IV - Internet & World Wide Web</h6>
+                                            <button class="btn btn-outline-primary notes-btn" onclick="showNotesModal('Unit 4 Notes')">
+                                                <i class="bi bi-file-text"></i> Notes
+                                            </button>
+                                        </div>
+                                        <div class="p-3 bg-light rounded">
+                                            <p class="mb-2"><strong>Topics Covered:</strong></p>
+                                            <ul class="mb-3">
+                                                <li>Introduction of Internet and WWW</li>
+                                                <li>Basic working of Web Browser, popular web browsers</li>
+                                                <li>Concepts of URL, Domain Name, Web Server</li>
+                                                <li>Smartphone Apps, Email, Instant Messaging, ISP</li>
+                                                <li>Communication and Collaboration: e-governance, search engines</li>
+                                                <li>Web hosting, netiquettes</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Practical Syllabus -->
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h6 class="text-success mb-3">Practical Syllabus (2 Credits)</h6>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="card border-success">
+                                                    <div class="card-header bg-success text-white">
+                                                        <h6 class="mb-0">MS Word Basics</h6>
+                                                    </div>
+                                                    <div class="card-body">
+                                                        <ul class="list-unstyled small">
+                                                            <li>• Word Processing basics</li>
+                                                            <li>• Formatting and editing</li>
+                                                            <li>• Tables and images</li>
+                                                            <li>• Mail merge</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="card border-info">
+                                                    <div class="card-header bg-info text-white">
+                                                        <h6 class="mb-0">MS Excel Basics</h6>
+                                                    </div>
+                                                    <div class="card-body">
+                                                        <ul class="list-unstyled small">
+                                                            <li>• Worksheets and formulas</li>
+                                                            <li>• Data entry and formatting</li>
+                                                            <li>• Charts and graphs</li>
+                                                            <li>• Data analysis</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="card border-warning">
+                                                    <div class="card-header bg-warning text-dark">
+                                                        <h6 class="mb-0">PowerPoint Basics</h6>
+                                                    </div>
+                                                    <div class="card-body">
+                                                        <ul class="list-unstyled small">
+                                                            <li>• Creating presentations</li>
+                                                            <li>• Templates and themes</li>
+                                                            <li>• Animations and transitions</li>
+                                                            <li>• Multimedia integration</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="text-center mt-5">
+                    <button class="btn btn-outline-secondary me-2" onclick="showSection('overview')">
+                        <i class="bi bi-arrow-left"></i> Course Overview
+                    </button>
+                    <button class="btn btn-primary" onclick="showSection('sem2')">
+                        Next: Semester 2 <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
